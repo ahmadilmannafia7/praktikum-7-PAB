@@ -20,7 +20,8 @@
         "foregroundImage": "./assets/chelsea.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.ahmadilmannafia.TodoList"
     },
     "web": {
       "favicon": "./assets/favicon.png"
